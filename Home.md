@@ -31,7 +31,7 @@
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
   Windows版	：7、8.1  
-  Mac版		：10.9.4、10.9.5 、10.10.1
+  Mac版		：10.10.3
 
 ## <a name="procedure">使い方  
 - １．CellAnimeToolを実行し使用するpng画像を登録します。  
