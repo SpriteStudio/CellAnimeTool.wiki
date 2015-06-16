@@ -1,6 +1,5 @@
 ### アップデート
 - [更新履歴master](https://github.com/SpriteStudio/CellAnimeTool/commits/master)
-- [更新履歴develop](https://github.com/SpriteStudio/CellAnimeTool/commits/develop)
 - [既知の不具合](https://github.com/SpriteStudio/CellAnimeTool/issues?labels=bug)
 - [未対応の課題](https://github.com/SpriteStudio/CellAnimeTool/issues?q=is%3Aopen+-label%3Abug+-label%3Aquestion)
 
