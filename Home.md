@@ -107,7 +107,6 @@ sspjをSpriteStudioで開き編集してください。
  - [New Issue]ボタンを押して新規作成します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入します。
-  - 同じ欄に、ご利用の Photoshop のバージョンを記載
   - 同じ欄に、ご利用の OS のバージョンを記載
  - [Submit new issue] を押して完了です。
 
