@@ -1,13 +1,13 @@
 ==============================================================================
 
-# CellAnimeTool v1.0.1
+# SsCellAnimeTool v1.0.1
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==============================================================================
 
 ## <a name="summary">概要  
-- CellAnimeToolとは  
+- SsCellAnimeToolとは  
 連番画像ファイルからSpriteStudioのアニメーションデータを作成するツールです。  
 　  
 連番画像ファイルをトリミングし１枚の画像にパッキングし、元画像をセルとして登録したssceを作成します。  
