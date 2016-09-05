@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SsCellAnimeTool v1.0.1
+# SsCellAnimeTool v1.0.2
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -24,9 +24,9 @@
 - リポジトリの Tools フォルダの下の CellAnimeTool.zip が実行ファイルのアーカイブです。  
  以下からダウンロードして下さい。  
   - Windows版  
- [ダウンロード](https://github.com/SpriteStudio/CellAnimeTool/blob/master/Tools/CellAnimeTool.zip?raw=true)  
+ [ダウンロード](https://github.com/SpriteStudio/CellAnimeTool/blob/master/Tools/SsCellAnimeTool.zip?raw=true)  
   - Mac版  
- [ダウンロード](https://github.com/SpriteStudio/CellAnimeTool/blob/master/Tools/CellAnimeTool_Mac.zip?raw=true)  
+ [ダウンロード](https://github.com/SpriteStudio/CellAnimeTool/blob/master/Tools/SsCellAnimeTool_Mac.zip?raw=true)  
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
