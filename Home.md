@@ -35,7 +35,7 @@ SsCellAnimeToolで作成したアニメーションデータはSpriteStudio Ver5
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
   Windows版	：7、8.1  
-  Mac版		：10.12.3
+  Mac版		：10.13.6
 
 ## <a name="procedure">使い方  
 - １．SsCellAnimeToolを実行し使用するpng画像を登録します。  
