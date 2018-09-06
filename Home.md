@@ -30,7 +30,8 @@ SsCellAnimeToolで作成したアニメーションデータはSpriteStudio Ver5
   - Windows版  
  [ダウンロード](https://github.com/SpriteStudio/CellAnimeTool/blob/master/Tools/SsCellAnimeTool.zip?raw=true)  
   - Mac版  
- [ダウンロード](https://github.com/SpriteStudio/CellAnimeTool/blob/master/Tools/SsCellAnimeTool_Mac.dmg?raw=true)  
+OSX10.12からダウンロードしたファイルは実行できなくなりました。  
+Gitクライアントを使用して当リポジトリをクローンし、中に含まれるSsCellAnimeTool_Mac.dmgのファイルをコピーして使用してください。  
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
