@@ -34,7 +34,7 @@ SsCellAnimeToolで作成したアニメーションデータはSpriteStudio Ver5
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
-  Windows版	：7、8.1  
+  Windows版	：10  
   Mac版		：10.13.6
 
 ## <a name="procedure">使い方  
